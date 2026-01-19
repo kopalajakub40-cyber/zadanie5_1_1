@@ -5,3 +5,5 @@ staszek 4 3
 staszek\ 33 4
 kuba kopala 21 1
 staszek kowalski 24 2
+staszek jakis 65 1
+kuba kopala 22 1 05.05.2004

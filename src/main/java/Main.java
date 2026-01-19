@@ -14,7 +14,7 @@ class Main {
                 return;
             }
             for (Student current : students) {
-                System.out.println(current.ToString());
+                System.out.println(current.toString());
             }
             System.out.println("------------------------------");
         } catch (IOException e) {
@@ -30,6 +30,9 @@ class Main {
 
             System.out.print("Podaj nazwisko studenta: ");
             String nazwisko = scanner.nextLine();
+
+            System.out.print("Podaj datę urodzenia studenta: ");
+            String dateOfBirth = scanner.nextLine();
 
             int age = -1;
             boolean validAge = false;
@@ -47,9 +50,9 @@ class Main {
                 }
             }
             int indexNumber = service.generateNextIndexNumber();
-            Student newStudent = new Student(name, nazwisko, age, indexNumber); 
+            Student newStudent = new Student(name, nazwisko, age, indexNumber, dateOfBirth); 
             service.addStudent(newStudent);
-            System.out.println("Student '" + name + " " + nazwisko + " " + age + " " + indexNumber + "' został dodany do bazy.");
+            System.out.println("Student '" + name + " " + nazwisko + " " + age + " " + indexNumber + " " + dateOfBirth + "' został dodany do bazy.");
 
         } catch (IOException e) {
             System.out.println("Wystąpił błąd podczas zapisu danych: " + e.getMessage());
